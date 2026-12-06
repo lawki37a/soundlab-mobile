@@ -2,7 +2,7 @@
   "name": "SoundLab Mobile \u2014 Offline DAW",
   "short_name": "SoundLab",
   "description": "100% offline browser-based Digital Audio Workstation inspired by FL Studio Mobile.",
-  "start_url": "./index.html",
+  "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "any",
