@@ -462,11 +462,50 @@
  }
  .toast.show { opacity: 1; }
 
- @media (max-width: 720px) {
- .last-param-pill { display: none; }
- .track-headers { width: 132px; }
- .drum-pads-dock { grid-template-columns: repeat(4, 1fr); }
- }
+@media (max-width: 720px) {
+  html, body, .app { height: 100dvh; }
+  .topbar {
+    height: 78px;
+    flex-wrap: wrap;
+    align-content: center;
+    padding: 5px 8px;
+    gap: 5px 6px;
+  }
+  .topbar .tb-group:nth-child(1) { order: 1; gap: 4px; }
+  .topbar .tb-group:nth-child(3) { order: 2; gap: 4px; }
+  .topbar .tb-group:nth-child(2) {
+    order: 3;
+    flex-basis: 100%;
+    justify-content: space-between;
+    gap: 6px;
+  }
+  .tbtn { height: 30px; min-width: 30px; padding: 0 7px; font-size: 11px; }
+  .home-btn { width: 32px; height: 30px; font-size: 15px; }
+  .readout { height: 28px; padding: 0 7px; gap: 5px; font-size: 11px; white-space: nowrap; }
+  .readout .pos { min-width: 28px; }
+  .last-param-pill {
+    display: flex;
+    flex: 1;
+    min-width: 0;
+    max-width: none;
+    height: 28px;
+    padding: 0 4px 0 8px;
+  }
+  .last-param-pill span { max-width: none; flex: 1; }
+  .rack-drawer { top: 78px; }
+  .editor-overlay { inset: 78px 0 0 0; }
+  .playlist-toolbar { height: auto; min-height: 32px; flex-wrap: wrap; padding: 4px 8px; gap: 4px; }
+  .track-headers { width: 112px; }
+  .ed-hdr { height: auto; min-height: 40px; flex-wrap: wrap; padding: 6px 8px; gap: 6px; }
+  .ed-hdr > div { flex-wrap: wrap; }
+  .graph-hdr { height: auto; min-height: 32px; flex-wrap: wrap; padding: 5px 8px; gap: 6px; }
+  .graph-body { padding: 8px; }
+  .drum-lane-hdr { width: 88px; }
+  .drum-pads-dock { grid-template-columns: repeat(4, 1fr); }
+  .pr-keys { width: 42px; }
+  .vkb-dock { height: 84px; padding: 5px 6px; gap: 5px; }
+  .vkb-ctrl { width: 52px; }
+}
 </style>
 </head>
 <body>
