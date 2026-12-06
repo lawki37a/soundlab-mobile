@@ -4,7 +4,7 @@
   "description": "100% offline browser-based Digital Audio Workstation inspired by FL Studio Mobile.",
   "start_url": "./",
   "scope": "./",
-  "display": "standalone",
+  "display": "fullscreen",
   "orientation": "any",
   "background_color": "#181e26",
   "theme_color": "#ff8c2a",
