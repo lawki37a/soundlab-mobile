@@ -1,4 +1,4 @@
-const CACHE_NAME = 'soundlab-mobile-v4';
+const CACHE_NAME = 'soundlab-mobile-v5';
 const ASSETS = [
   './',
   './manifest.json',
@@ -65,11 +65,5 @@ self.addEventListener('fetch', (event) => {
         return res;
       })
       .catch(() => caches.match(event.request))
-  );
-});
-
-        return res;
-      }).catch(() => caches.match('./index.html'));
-    })
   );
 });
